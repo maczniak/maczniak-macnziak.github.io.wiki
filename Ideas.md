@@ -41,7 +41,7 @@
 * Chinese stock
 * Clojure, Groovy and Gradle, Ruby
 * D3
-* algorithms - BSP, approximate counting algorithm, DHT (TeleHash-like)
+* algorithms - DSP, BSP, approximate counting algorithm, DHT (TeleHash-like)
 * Sensu, Docker*
 
 ## write
