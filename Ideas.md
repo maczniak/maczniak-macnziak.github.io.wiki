@@ -7,16 +7,17 @@
 * stackfinder
 * bitcoin treasure island
 * comic face morph using a JavaScript library
-* OpenSSL in Go
+* OpenSSL, OTP, Korean character set translator, dlopen(), bitcoin implementation, in Go
+* Go debugger (channel debugging)
+* XMPP server, client, load tester (like boom) in Go
 * Foursquare for iPad (Kim Yoonjin's idea)
 * iPhone as PC driving wheel controller (Kim Yoonjin's idea)
-* Go debugger (channel debugging)
 * WebRTC solution
 * goodbye OS (SDN, router, layer 7 load balancer)
 * collaborative translation software (like SDL Trados Studio)
 * programming tools matter!
 ** intent-based programming (_Quality Code_, [Visual Studio code search feature](http://www.infoq.com/news/2014/02/coding_by_web))
-* productivity tool using Google Apps/Drive API (like [Streak](http://www.streak.com/), [Google Apps Marketplace](http://www.google.com/enterprise/marketplace/))
+* productivity tool using Google Apps/Drive API (like [Streak](http://www.streak.com/), [Google Apps Marketplace](http://www.google.com/enterprise/marketplace/), pair programming)
 * SeoulBus to [GTFS](https://developers.google.com/transit/)
 * MySQLdb Windows binary for Python 3.x
 * Wolfram Language implementation
@@ -28,6 +29,17 @@
 * working time tracking app
 * sports real-time analysis using computer vision
 * Raspberry Pi NAS
+* JavaScript panorama viewer
+* FPGA password cracker
+* log viewer CUI/GUI with pattern learning, log library
+* Android Wear clock face
+* Android [WhoWho](https://play.google.com/store/apps/details?id=com.ktcs.whowho) (red color for the illiterate)
+* digital asset copy protection, in-browser cryptocurrency mining network ([1](http://www.technologyreview.com/review/524691/marginally-useful/))
+* Git UI ([Stash](https://www.atlassian.com/software/stash))
+* isometric video stitcher with GUI editor
+* OpenXC vehicle data collector and analyzer
+* HWP parser for Apache Tika
+* mod_security for nginx
 
 ## study
 
@@ -42,12 +54,23 @@
 * Clojure, Groovy and Gradle, Ruby
 * D3
 * algorithms - DSP, BSP, approximate counting algorithm, DHT (TeleHash-like)
-* Sensu, Docker*
+* Sensu, Docker*, systemd
+* distributed system - theory, raft, lock-free algorithm, ZooKeeper
+* OAuth
+* deep learning ([1](http://radar.oreilly.com/2014/03/why-deep-belief-matters-so-much.html), [2](https://www.jetpac.com/deepbelief))
+* company culture (Holacracy, ROWE, Remote)
+* Three.js
+* cryptography - IPSec, TLS
+* pair programming using tmux ([1](http://pivotallabs.com/how-we-use-tmux-for-remote-pair-programming/))
+* ThoughtWorks Technology Radar
+* SciPy documents
 
 ## write
 
 * Go, groupcache
 * lambda architecture
+* image processing for dummies
+* distributed computing for dummies
 
 ## translate
 
@@ -57,4 +80,7 @@
 * _Learn You Some Erlang for Great Good!_
 * [Retr-O-Mat](https://github.com/findingmarbles/Retromat)
 * Nathan Marz's _Big Data_
-* Java API
+* Java API (JCache)
+* _The Signal and the Noise_
+* Crypto 101
+* Extensible Web Manifesto
