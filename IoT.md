@@ -12,7 +12,7 @@ DTLS -> CoAP -> LWM2M -> MQTT -> RPL
 
 ## technology
 
-CoRE, ROLL, 6LoWPAN, BLE, NFC, ZigBee, SCTP, TSMP, EXI, oBIX, SensorML, EEML, sMAP, SenML, industrial IoT, DDS, XMPP, AMQP
+CoRE, ROLL, 6LoWPAN, BLE, NFC, ZigBee, SCTP, TSMP, EXI, oBIX, SensorML, EEML, sMAP, SenML, industrial IoT, DDS, XMPP, AMQP, [CAP](http://en.wikipedia.org/wiki/Common_Alerting_Protocol)
 
 ## link
 
