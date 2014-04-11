@@ -31,7 +31,7 @@
 * Raspberry Pi NAS
 * JavaScript panorama viewer
 * FPGA password cracker
-* log viewer CUI/GUI with pattern learning, log library
+* log viewer CUI/GUI with pattern learning, log library (logster < logstash)
 * Android Wear clock face
 * Android [WhoWho](https://play.google.com/store/apps/details?id=com.ktcs.whowho) (red color for the illiterate)
 * digital asset copy protection, in-browser cryptocurrency mining network ([1](http://www.technologyreview.com/review/524691/marginally-useful/))
@@ -40,6 +40,7 @@
 * OpenXC vehicle data collector and analyzer
 * HWP parser for Apache Tika
 * mod_security for nginx
+* open world simulator - agent-based behavior, microeconomics, randomly generated terrain
 
 ## study
 
