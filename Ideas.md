@@ -41,6 +41,8 @@
 * HWP parser for Apache Tika
 * mod_security for nginx
 * open world simulator - agent-based behavior, microeconomics, randomly generated terrain
+* lego creation dictionary
+* food label dictionary
 
 ## study
 
