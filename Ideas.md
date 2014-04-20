@@ -43,6 +43,7 @@
 * open world simulator - agent-based behavior, microeconomics, randomly generated terrain
 * lego creation dictionary
 * food label dictionary
+* SQL interface for BDD (SQLite, MySQL, PostgreSQL, ..., Go)
 
 ## study
 
@@ -74,6 +75,8 @@
 * lambda architecture
 * image processing for dummies
 * distributed computing for dummies
+* functional sound programming
+* guide for new hire programmers
 
 ## translate
 
@@ -83,7 +86,7 @@
 * _Learn You Some Erlang for Great Good!_
 * [Retr-O-Mat](https://github.com/findingmarbles/Retromat)
 * Nathan Marz's _Big Data_
-* Java API (JCache)
+* Java API (JCache), SE/EE Tutorial
 * _The Signal and the Noise_
 * Crypto 101
 * Extensible Web Manifesto
