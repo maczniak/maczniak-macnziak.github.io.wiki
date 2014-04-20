@@ -44,6 +44,8 @@
 * lego creation dictionary
 * food label dictionary
 * SQL interface for BDD (SQLite, MySQL, PostgreSQL, ..., Go)
+* (git-based?) wiki
+* offline map app
 
 ## study
 
