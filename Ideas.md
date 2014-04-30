@@ -1,7 +1,7 @@
 ## develop
 
 * hangul.js
-* subway project
+* subway project (+[Digital Shadow](http://digitalshadow.com/))
 * old games reverse engineering
 * one map api
 * stackfinder
@@ -25,7 +25,7 @@
 * Presto ODBC driver for ODBC and many data formats
 * Windows network switcher that changes proxy and routing table information
 * distributed computing using web browser, real-time transcoding in web browser
-* code art blog ([DevArt](https://devart.withgoogle.com/))
+* code art blog ([DevArt](https://devart.withgoogle.com/)), turn tweet into sound
 * working time tracking app
 * sports real-time analysis using computer vision
 * Raspberry Pi NAS
@@ -46,6 +46,13 @@
 * SQL interface for BDD (SQLite, MySQL, PostgreSQL, ..., Go)
 * (git-based?) wiki
 * offline map app
+* save storage by collaborative multimedia rating
+* multimedia file fingerprint search (+wiki)
+* make panorama from (game) video
+* SfM - mobile 3d scanner, 3d construction from Street View
+* malicious movie rating detection
+* node-webkit project such as markdown editor and tagged image viewer
+* IoT API portal
 
 ## study
 
