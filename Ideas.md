@@ -53,6 +53,12 @@
 * malicious movie rating detection
 * node-webkit project such as markdown editor and tagged image viewer
 * IoT API portal
+* Linux kernel reference site (line-to-discussion, which function may sleep)
+* New Relic clone
+* Go profiler
+* CUDA in Go
+* native Go implementation of QUIC
+* end-to-end network encryption layer for containers
 
 ## study
 
@@ -77,6 +83,7 @@
 * pair programming using tmux ([1](http://pivotallabs.com/how-we-use-tmux-for-remote-pair-programming/))
 * ThoughtWorks Technology Radar
 * SciPy documents
+* new Linux syscalls
 
 ## write
 
