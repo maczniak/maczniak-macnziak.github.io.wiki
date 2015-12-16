@@ -1,3 +1,5 @@
+**[latest version](https://gist.github.com/maczniak/98a7e56bca0427b38089) in my gist**
+
 ## develop
 
 * hangul.js
